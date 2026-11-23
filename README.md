@@ -17,7 +17,7 @@ run `duckdb`.
 Packages are built automatically from official upstream releases (usually
 within hours) and served from **[deb.griffo.io](https://deb.griffo.io)** for
 Debian (bookworm, trixie, forky, sid) and Ubuntu (jammy, noble, questing,
-resolute) on amd64 and arm64 (the architectures upstream publishes Linux
+resolute, stonking) on amd64 and arm64 (the architectures upstream publishes Linux
 CLI binaries for).
 
 ## Install
